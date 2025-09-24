@@ -39,6 +39,6 @@
 
 ---
 
-## Authorised By
+## Author
 **Vinayak Ojha**  
 [LinkedIn Profile](https://www.linkedin.com/in/vinayak-ojha-845854322)
